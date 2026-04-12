@@ -49,4 +49,6 @@ João Victor Pereira Alves
 
 ## 🔗 Repositório
 
-(coloque aqui o link do GitHub)
+(https://github.com/palvesjoao7-prog/Entrega-inicia-)
+
+
