@@ -1,0 +1,5 @@
+Linting(Ruff)
+pytest
+ruff
+
+VERSION 1.0.0
